@@ -15,10 +15,10 @@ I learn by building. One lesson changed everything for me: you don't fully learn
 
 ## Featured projects
 
-- **[Job-Agent](https://github.com/Safwan-shafiq/Job-Agent)** — A Python-based job application agent with a web interface and deployment configuration.
-- **[Chatbot](https://github.com/Safwan-shafiq/Chatbot)** — An AI agent/chatbot built with Python and Streamlit.
-- **[Safwan-Portfolio](https://github.com/Safwan-shafiq/Safwan-Portfolio)** — My personal portfolio built with Next.js and TypeScript.
-- **[Safwan-Royale-Hotel](https://github.com/Safwan-shafiq/Safwan-Royale-Hotel-)** — A luxury hotel website built with JavaScript, HTML, and CSS.
+- **[Chatbot](https://github.com/Safwan-shafiq/Chatbot)** — An AI agent/chatbot built with Python, LangChain, LangGraph, Groq, and Streamlit, with calculator and web-search tools.
+- **[Safwan-Portfolio](https://github.com/Safwan-shafiq/Safwan-Portfolio)** — My personal portfolio built with Next.js, React, and TypeScript.
+- **[Safwan-Royale-Hotel](https://github.com/Safwan-shafiq/Safwan-Royale-Hotel-)** — A hotel booking and management web app built with JavaScript, HTML, CSS, and Firebase Firestore.
+- **[Abdul-Hayyee](https://github.com/Safwan-shafiq/Abdul-Hayyee)** — An interactive birthday web experience with galleries, films, gifts, music, and a candle-blowing finale.
 
 ## Currently
 
